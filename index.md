@@ -1,44 +1,42 @@
 ---
-title: hasti fathi
+layout: default
+title: Hasti Fathi | CMP2003 Portfolio
 ---
 
-# Hi, I'm hasti fathi 👋
+# Hi, I'm Hasti Fathi 👋
 
 Computer Engineering student at **Bahçeşehir University**.
-This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
+This portfolio presents my C++ coursework for *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+[GitHub Profile](https://github.com/hasti-fathi) · [Portfolio Repository](https://github.com/hasti-fathi/hasti-fathi.github.io)
 
 ---
 
 ## 🧱 CMP2003 Labs
 
 | Lab | Topic | What I built | Code |
-|:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/hasti-fathi/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/hasti-fathi/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+|:---:|---|---|:---:|
+| 3 | Complexity Analysis | Compared three maximum-subarray algorithms: cubic brute force, quadratic running sum and linear Kadane's algorithm. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | Implemented unordered removal, removal of all matching values, and minimum and maximum operations. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Implemented insertion, removal by position and value, deep copying, and in-place reversal. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | Implemented a linked list stored in an array, recursive palindrome checking, and reverse printing. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Built array-based and linked stacks and queues, and used a stack to check balanced brackets. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Implemented sequential, binary and interpolation searches, plus hash tables using linear probing and chaining. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Implemented selection and insertion sorts, merging for merge sort, and partitioning for quick sort. | [view](https://github.com/hasti-fathi/hasti-fathi.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
-## 📈 Big-O cheat sheet (what I learned)
+## 📈 Big-O cheat sheet
 
 | Structure / algorithm | Search | Insert | Delete |
 |---|:---:|:---:|:---:|
-| Array list | O(n) | O(n) | O(n) |
-| Linked list | O(n) | O(1) at the front | O(n) |
-| Stack / Queue | – | O(1) | O(1) |
-| Binary search (sorted array) | O(log n) | – | – |
-| Hash table | O(1) average | O(1) average | – |
+| Unordered array list | O(n) | O(1) with spare capacity | O(1) at a known index, O(n) by value |
+| Singly linked list | O(n) | O(1) at the front | O(n) by value |
+| Stack / Queue | — | O(1) | O(1) |
+| Binary search (sorted array) | O(log n) | — | — |
+| Hash table | O(1) average | O(1) average | — |
 
 | Sort | Best | Worst |
 |---|:---:|:---:|
@@ -51,4 +49,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+Lab 8 — Searching & Hashing is especially interesting because it shows how the organization of data affects search efficiency. Handling collisions with linear probing and chaining illustrates the trade-offs behind hash table design.
